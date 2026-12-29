@@ -14,7 +14,7 @@ On Android, open the link in Chrome, then menu › **Install app**.
 
 ## Good to know
 
-- Your planner is saved on your phone only. Nothing is sent anywhere, and this repository never holds your data.
+- Your planner is saved on your phone only, unless you sign in under Settings › **Sync between devices**: then it is also kept in your account, to show on your other devices. This repository never holds your data.
 - The app on the home screen keeps its own planner, apart from Safari.
 - Once opened, it works with no connection.
 - Keep a copy now and then: Settings › **Download my data** › **Save to Files**. **Restore from a file** brings it back.
